@@ -1,0 +1,6 @@
+'use client';
+import { useEffect } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Lenis from 'lenis';
+export default function Experience(){useEffect(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;gsap.registerPlugin(ScrollTrigger);const lenis=new Lenis({duration:1.05,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);const tick=(t:number)=>lenis.raf(t*1000);gsap.ticker.add(tick);gsap.ticker.lagSmoothing(0);const ctx=gsap.context(()=>{gsap.fromTo('.hero-reveal',{y:35,opacity:0},{y:0,opacity:1,duration:1.1,stagger:.12,ease:'power3.out',delay:.15});gsap.utils.toArray<HTMLElement>('.reveal').forEach(el=>gsap.fromTo(el,{y:42,opacity:0},{y:0,opacity:1,duration:.85,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));gsap.utils.toArray<HTMLElement>('.image-reveal').forEach(el=>gsap.fromTo(el,{clipPath:'inset(10% 0 10% 0)',scale:1.04},{clipPath:'inset(0% 0 0% 0)',scale:1,duration:1.25,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}}));});return()=>{ctx.revert();gsap.ticker.remove(tick);lenis.destroy();ScrollTrigger.getAll().forEach(s=>s.kill())}},[]);return null}
