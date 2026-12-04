@@ -1,4 +1,4 @@
-# Sorria Jundiaí — landing page
+# CROCO Odontologia Sorocaba — landing page
 
 Landing page em Next.js App Router + TypeScript + Tailwind CSS + GSAP/ScrollTrigger + Lenis.
 
@@ -13,7 +13,7 @@ Acesse http://localhost:3000.
 
 ## Antes de publicar
 
-Edite `lib/config.ts`: WhatsApp oficial (DDI+DDD+número), serviços efetivamente oferecidos, link da ficha oficial do Google, Instagram confirmado, nome do responsável técnico e CRO. Confirme também a nota 4,7 e 210 avaliações. Atualmente o botão de agendamento é desativado até cadastrar o WhatsApp.
+Os dados atuais da clínica estão centralizados em `lib/config.ts`: CROCO Odontologia Sorocaba, endereço no Centro de Sorocaba, telefone (15) 98155-9770, nota 4,9 e 638 avaliações. Os links sociais ainda apontam para os domínios informados; substitua-os pelos perfis oficiais quando disponíveis.
 
 Substitua as imagens externas demonstrativas por fotografias autorizadas e reais da clínica; revise a política de privacidade e os requisitos publicitários do CFO/CRO. O projeto não inclui política de privacidade fictícia nem depoimentos inventados.
 
